@@ -1,0 +1,10 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+.claude/
+*~
+
+AI_USE_LOG.md
+Homework8.pdf
